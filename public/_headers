@@ -4,6 +4,9 @@
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  # Site not launched yet: keep every page and PDF out of search engines.
+  # Remove this line on launch day.
+  X-Robots-Tag: noindex, nofollow
 
 # Scripts in /public keep the same name between deploys: always revalidate them.
 /*.js
